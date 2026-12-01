@@ -1,0 +1,59 @@
+<X3D>
+  <Scene>
+
+   
+    <!-- Construção do modelo do navio -->
+    <Transform DEF='ship'>
+      <!-- Corpo do navio -->
+      <Shape>
+        <Appearance>
+          <Material diffuseColor='1.0 1.0 1.0'/>
+        </Appearance>
+        <Box size='2 1 6'/>
+      </Shape>
+
+      
+
+
+      <!-- Parte inferior do navio -->
+        <Transform translation='0 -0.5 0'>
+          <Shape>
+            <Appearance>
+              <Material diffuseColor='0.0 0.0 0.5'/>
+            </Appearance>
+            <Box size='2 0.1 6'/>
+          </Shape>
+        </Transform>
+
+      <!-- Chaminé do navio -->
+      <Transform translation='0 1 0'>
+        <Shape>
+          <Appearance>
+            <Material diffuseColor='1.0 0.0 0.0'/>
+          </Appearance>
+          <Cylinder height='1' radius='0.2'/>
+        </Shape>
+      </Transform>
+    </Transform>
+
+  <!-- Mar -->
+    <Transform translation='0 -2 0'>
+      <Shape>
+        <Appearance>
+          <Material diffuseColor='0.0 0.8 0.8'/>
+        </Appearance>
+        <Box size='50 0.1 50'/>
+      </Shape>
+    </Transform>
+
+
+    <!-- Céu -->
+    <Background skyColor='0.6 0.8 1.0'/>
+
+    <!-- Animação -->
+    <TimeSensor DEF='timer' cycleInterval='5' loop='true'/>
+    <PositionInterpolator DEF='move' key='0 0.5 1' keyValue='0 0 0, 0 5 0, 0 0 0'/>
+    <ROUTE fromNode='timer' fromField='fraction_changed' toNode='move' toField='set_fraction'/>
+    <ROUTE fromNode='move' fromField='value_changed' toNode='ship' toField='set_translation'/>
+  </Scene>
+</X3D>

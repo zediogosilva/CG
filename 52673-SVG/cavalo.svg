@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400">
+  <!-- Corpo do cavalo -->
+  <rect x="50" y="200" width="150" height="50" fill="saddlebrown" />
+
+  <!-- Cabeça do cavalo -->
+  <rect x="50" y="150" width="25" height= "50" fill="saddlebrown" />
+
+  <!-- Perna dianteira esquerda -->
+  <rect x="50" y="250" width="20" height="50" fill="saddlebrown" />
+
+  <!-- Perna dianteira direita -->
+  <rect x="180" y="250" width="20" height="50" fill="saddlebrown" />
+
+  <!-- Perna traseira esquerda -->
+  <rect x="80" y="250" width="20" height="50" fill="saddlebrown" />
+
+  <!-- Perna traseira direita -->
+  <rect x="150" y="250" width="20" height="50" fill="saddlebrown" />
+
+  <!-- Nariz do cavalo -->
+  <rect x="40" y="165" width="20" height="12" fill="saddlebrown" />
+
+  <!-- Orelha do cavalo -->
+  <rect x="69" y="141" width="6" height="14" fill="saddlebrown" />
+
+  <!-- Orelha do cavalo -->
+  <rect x="59" y="141" width="6" height="14" fill="saddlebrown" />
+
+  <!-- Cabeça do jóquei -->
+  <circle cx="120" cy="150" r="10" fill="yellow" />
+
+  <!-- Corpo do jóquei -->
+  <rect x="115" y="160" width="10" height="40" fill="red" />
+
+  <!-- Braço do jóquei -->
+  <rect x="120" y="175" width="2" height="15" fill="yellow" />
+
+  <!-- Perna do jóquei -->
+  <rect x="117" y="200" width="6" height="30" fill="gray" />
+
+  <!-- Olho do cavalo -->
+  <circle cx="55" cy="160" r="2" fill="black" />
+
+  <!-- Olho do jóquei -->
+  <circle cx="118" cy="148" r="1" fill="black" />
+
+  <!-- Nariz do cavalo -->
+  <rect x="195" y="200" width="20" height="12" fill="saddlebrown" />
+  <rect x="215" y="205" width="20" height="12" fill="saddlebrown" />
+
+</svg>
