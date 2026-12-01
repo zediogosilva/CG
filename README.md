@@ -1,0 +1,1 @@
+Collection of computer graphics demos in JavaScript and X3D: a Three.js 3D animated word, an X3D ship with sea, sky, and looping motion, an SVG horse-and-ghost scene with keyboard control and simple chasing behavior, and a Canvas 2D tent with a sun that follows it. Each demo explores a different rendering technology and animation technique.
